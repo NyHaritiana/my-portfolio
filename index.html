@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Portfolio</title>
+    <meta name="description" content="Roxy">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="vendor/select2/select2.min.css">
+    <link rel="stylesheet" href="vendor/owlcarousel/owl.carousel.min.css">
+    <link rel="stylesheet" href="vendor/lightcase/lightcase.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400|Work+Sans:300,400,700" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.min.css">
+    <link rel="stylesheet" href="css/tailwind.min.css">
+    <link rel="stylesheet" href="https://cdn.linearicons.com/free/1.0.0/icon-font.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
+</head>
+<body data-spy="scroll" data-target="#navbar" class="static-layout">
+	<nav id="header-navbar" class="navbar navbar-expand-lg py-4">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center text-white" href="/">
+                <h3 class="text-2xl mb-0"><span class="text-yellow-500">Ny Aina</span> Haritiana</h3>
+            </a>
+            <button onclick="downloadCV()" class="rounded bg-yellow-500 hover:bg-blue-800 text-white py-2 px-4"><span class="font-mycv">myCV</span></button>
+        </div>
+    </nav>
+
+<div id="side-search" class="sidenav">
+	<a href="javascript:void(0)" id="side-search-close">&times;</a>
+	<div class="sidenav-content">
+		<form action="">
+			<div class="input-group md-form form-sm form-2 pl-0">
+			  <input class="form-control my-0 py-1 red-border" type="text" placeholder="Search" aria-label="Search">
+			  <div class="input-group-append">
+			    <button class="input-group-text red lighten-3" id="basic-text1">
+			    	<span class="lnr lnr-magnifier"></span>
+			    </button>
+			  </div>
+			</div>
+		</form>
+	</div>
+</div>	
+<div class="jumbotron d-flex align-items-center">
+  <div class="container text-center">
+    <h1 class="display-1 mb-4">HA<br>RT</h1>
+  </div>
+  <div class="rectangle-1"></div>
+  <div class="rectangle-2"></div>
+  <div class="rectangle-transparent-1"></div>
+  <div class="rectangle-transparent-2"></div>
+  <div class="circle-1"></div>
+  <div class="circle-2"></div>
+  <div class="circle-3"></div>
+  <div class="triangle triangle-1">
+  	<img src="img/obj_triangle.png" alt="">
+  </div>
+  <div class="triangle triangle-2">
+  	<img src="img/obj_triangle.png" alt="">
+  </div>
+  <div class="triangle triangle-3">
+  	<img src="img/obj_triangle.png" alt="">
+  </div>
+  <div class="triangle triangle-4">
+  	<img src="img/obj_triangle.png" alt="">
+  </div>
+</div>	<!-- Features Section-->
+<section id="features" class="bg-white">
+    <div class="container">
+        <div class="section-content">
+            <!-- Section Title -->
+            <div class="title-wrap mt-1 flex flex-col items-center justify-center" data-aos="fade-up">
+                <img class="ml-12" src="img/hello.png" alt="hello world">
+                <p class="font-medium p-4 w-2/2">My full name is <b>RAMANDIMBIHANISOA Ny Aina Haritiana</b>, and I was born on March 4, 2002. I'm a Malagasy native from the city of Antananarivo, MADAGASCAR.<br/>
+                    I am a full-stack JS developper with a qualified ability in Frontend development using <b>React.js</b> or <b>Vue.js</b>.<br/>
+                    I am currently studying software engineering and databases at the "<b>Ecole Nationale d'Informatique(ENI)</b>" in Fianarantsoa, MADAGASCAR.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="section-featurettes" class="featurettes overlay bg-fixed" style="background-image: url(img/aina.jpg);">
+    <div class="container">
+        <div class="section-content">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="row align-items-center text-white">
+                        <div class="col-md-4 offset-md-2 col-sm-6" data-aos="fade-right">
+                            <h4 class="mb-4">Capture of the web application for stock management</h4>
+                            <p>Project carried out during my internship at the IT Department of the Ministry of Armed Forces, aimed at managing equipment and tracking incoming and outgoing stock. It was developed in <b>React.JS</b> using the <b>Express.JS</b> for backend.</p>
+                            <a href="https://github.com/NyHaritiana/Gestion-de-stock" type="button" class="btn btn-outline-primary bg-yellow-600 mt-4">go repo</a>
+                        </div>
+                        <div class="col-md-4 offset-md-right-2 col-sm-6" data-aos="flip-right">
+                            <img class="my-5" src="img/gStock.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>	
+<section id="section-featurettes" class="featurettes">
+    <div class="container">
+        <div class="section-content">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="row align-items-center">
+                        <div class="col-md-4 offset-md-2 col-sm-6" data-aos="flip-left">
+                            <img class="my-5" src="img/rails.png" alt="gestion pharmacie">
+                        </div>
+                        <div class="col-md-4 offset-md-right-2 col-sm-6" data-aos="fade-left">
+                            <h4 class="mb-4">Capture of our class's project</h4>
+                            <p>A web application developed using the <b>React.JS.</b> Developed using the C# <b>.NET</b> framework for the backend.</p>
+                            <a href="https://github.com/NyHaritiana/rail_mada" type="button" class="btn btn-outline-primary bg-yellow-600 mt-4">go repo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="testimonial" class="section-padding bg-fixed bg-white overlay" style="background-image: url(img/bg-white.jpg);">
+    <div class="container">
+        <div class="section-content" data-aos="fade-up">
+            <div class="heading-section text-center">
+                <h1 class="text-2xl">
+                    <span class="font-bold text-yellow-500">Others</span> Projects
+                </h1>
+            </div>
+            <div class="row">
+                <div class="testi-content testi-carousel owl-carousel">
+                    <div class="testi-item text-center">
+                        <img src="img/gCoop.png" alt="reservation train">
+                        <h4 class="testi-text"><b>e-Coop</b> is a desktop application.<br>Developed using the C++ for the backend and the Qt Design for the frontend.</h4>
+                        <div class="testi-meta-inner d-flex justify-content-center align-items-center">
+                            <div class="testi-details">
+                                <a href="https://github.com/NyHaritiana" type="button" class="btn btn-outline-secondary bg-blue-800 mt-4">go repo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testi-item text-center">
+                        <img src="img/vTeach.png" alt="gestion enseignant">
+                        <h4 class="testi-text"><b>VTEACH</b> is a web application.<br>Developed using the technology of Node.js for the backend and the Vue.js JavaScript framework for the frontend.</h4>
+                        <div class="testi-meta-inner d-flex justify-content-center align-items-center">
+                            <div class="testi-details">
+                                <a href="https://github.com/NyHaritiana" type="button" class="btn btn-outline-secondary bg-blue-800 mt-4">go repo</a>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="testi-item text-center">
+                         <img src="img/gPharma.png" alt="gestion stock">
+                         <h4 class="testi-text"><b>GESTION DE PHARMACIE</b> is a desktop application for my internship project.<br>Developed using the technology JAVA for the backend and the Scene Builder Java FX for the frontend.</h4>
+                        <div class="testi-meta-inner d-flex justify-content-center align-items-center">
+                            <div class="testi-details">
+                                <a href="https://github.com/NyHaritiana" type="button" class="btn btn-outline-secondary bg-blue-800 mt-4">go repo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="portfolio" class="bg-white">
+    <div class="container">
+        <div class="section-content">
+            <!-- Section Title -->
+            <div class="title-wrap">
+                <h2 class="section-title">My <b class="text-yellow-500">Design</b> experiences</h2>
+                <p class="section-sub-title">Adobe Illustrator and Photoshop are also among my favorite workspaces<br>I like creating illustrative images for texts.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-12 portfolio-holder mt-3">
+                    <div class="filter-button-group btn-filter d-flex justify-content-center">
+                        <a tabindex="0" class="is-checked" data-filter="*">Show All</a>
+                        <a tabindex="0" data-filter=".minimalism">Minimalism</a>
+                        <a tabindex="0" data-filter=".vintage">Vintage</a>
+                        <a tabindex="0" data-filter=".creative">Creative</a>
+                    </div>
+                    <div class="grid-portfolio">
+                        <div class="grid-sizer"></div>
+                        <div class="gutter-sizer"></div>
+                        <!-- Portfolio Item -->
+                        <div class="grid-item minimalism" data-aos="fade-up">
+                            <div class="grid-item-wrapper">
+                                <img src="img/wiseman.jpg" alt="portfolio-img" class="portfolio-item">
+                                <div class="grid-info">
+                                    <div class="grid-link d-flex justify-content-center">
+                                        <a class="img-pop" data-rel="lightcase" href="img/wiseman.jpg" title="Wise man">
+                                            <span class="lnr lnr-move"></span>
+                                        </a>
+                                        <a class="ext-link" href="https://unsplash.com/" target="_blank">
+                                            <span class="lnr lnr-link"></span>
+                                        </a>
+                                    </div>
+                                    <div class="grid-title">
+                                        <h4>PROVERBES 24:5</h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="grid-item vintage" data-aos="fade-up">
+                            <div class="grid-item-wrapper">
+                                <img src="img/perseverance.jpg" alt="portfolio-img" class="portfolio-item">
+                                <div class="grid-info">
+                                    <div class="grid-link d-flex justify-content-center">
+                                        <a class="img-pop" data-rel="lightcase" href="img/perseverance.jpg" title="Perseverance">
+                                            <span class="lnr lnr-move"></span>
+                                        </a>
+                                        <a class="ext-link" href="https://unsplash.com/" target="_blank">
+                                            <span class="lnr lnr-link"></span>
+                                        </a>
+                                    </div>
+                                    <div class="grid-title">
+                                        <h4>MATTHIEU 24:13</h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="grid-item creative grid-item-height" data-aos="fade-up">
+                            <div class="grid-item-wrapper">
+                                <img src="img/child.jpg" alt="portfolio-img" class="portfolio-item">
+                                <div class="grid-info">
+                                    <div class="grid-link d-flex justify-content-center">
+                                        <a class="img-pop" data-rel="lightcase" href="img/child.jpg" title="Child of God">
+                                            <span class="lnr lnr-move"></span>
+                                        </a>
+                                        <a class="ext-link" href="https://unsplash.com/" target="_blank">
+                                            <span class="lnr lnr-link"></span>
+                                        </a>
+                                    </div>
+                                    <div class="grid-title">
+                                        <h4>JEAN 1:12</h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="grid-item creative" data-aos="fade-up">
+                            <div class="grid-item-wrapper">
+                                <img src="img/sp.jpg" alt="portfolio-img" class="portfolio-item">
+                                <div class="grid-info">
+                                    <div class="grid-link d-flex justify-content-center">
+                                        <a class="img-pop" data-rel="lightcase" href="img/sp.jpg" title="Supernatural">
+                                            <span class="lnr lnr-move"></span>
+                                        </a>
+                                        <a class="ext-link" href="https://unsplash.com/" target="_blank">
+                                            <span class="lnr lnr-link"></span>
+                                        </a>
+                                    </div>
+                                    <div class="grid-title">
+                                        <h4>EXODE 34:10</h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="grid-item vintage" data-aos="fade-up">
+                            <div class="grid-item-wrapper">
+                                <img src="img/creat.jpg" alt="portfolio-img" class="portfolio-item">
+                                <div class="grid-info">
+                                    <div class="grid-link d-flex justify-content-center">
+                                        <a class="img-pop" data-rel="lightcase" href="img/creat.jpg" title="Don't worry">
+                                            <span class="lnr lnr-move"></span>
+                                        </a>
+                                        <a class="ext-link" href="https://unsplash.com/" target="_blank">
+                                            <span class="lnr lnr-link"></span>
+                                        </a>
+                                    </div>
+                                    <div class="grid-title">
+                                        <h4>LUC 12:32</h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="grid-item creative" data-aos="fade-up">
+                            <div class="grid-item-wrapper">
+                                <img src="img/jesus.jpg" alt="portfolio-img" class="portfolio-item">
+                                <div class="grid-info">
+                                    <div class="grid-link d-flex justify-content-center">
+                                        <a class="img-pop" data-rel="lightcase" href="img/jesus.jpg" title="Jesus">
+                                            <span class="lnr lnr-move"></span>
+                                        </a>
+                                        <a class="ext-link" href="https://unsplash.com/" target="_blank">
+                                            <span class="lnr lnr-link"></span>
+                                        </a>
+                                    </div>
+                                    <div class="grid-title">
+                                        <h4>ESAIE 9:5</h4>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="client" class="overlay bg-fixed" style="background-image: url(img/aina.jpg);">
+    <div class="container">
+        <div class="section-content" data-aos="fade-up">
+            <div class="row ">
+                <div class="col-md-12">
+                    <div class="title-wrap mb-5">
+                        <h2>my favorite workspaces</h2>
+                    </div>
+                </div>
+                <!-- Client Holder -->
+                <div class="col-md-12 client-holder">
+                    <div class="client-slider owl-carousel">
+                        <div class="client-item">
+                            <img class="img-responsive" src="img/green.png" alt="nuxt.JS">
+                        </div>
+                        <div class="client-item">
+                            <img class="img-responsive" src="img/git.png" alt="github">
+                        </div>
+                        <div class="client-item">
+                            <img class="img-responsive" src="img/icorect.png" alt="react.JS">
+                        </div>
+                        <div class="client-item">
+                            <img class="img-responsive" src="img/icovscode.png" alt="vs code">
+                        </div>
+                        <div class="client-item">
+                            <img class="img-responsive" src="img/logo.svg" alt="vue.JS">
+                        </div>
+                        <div class="client-item">
+                            <img class="img-responsive" src="img/nodejs.png" alt="express.JS">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+<section id="reservation" class="bg-white section-content">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                <div class="bg-white p-5 shadow">
+                    <div class="heading-section text-center">
+                        <h2 class="mb-4">Contact Me</h2>
+                    </div>
+                    <form name="contact-me" id="contactForm">
+                        <div class="row">
+                            <div class="col-md-12 form-group">
+                                <input type="text" class="form-control" id="name" name="name" placeholder="Name">
+                            </div>
+                            <div class="col-md-12 form-group">
+                                <input type="text" class="form-control" id="email" name="email" placeholder="Email">
+                            </div>
+                            <div class="col-md-12 form-group">
+                                <textarea class="form-control" id="message" name="message" rows="6" placeholder="Your Message ..."></textarea>
+                            </div>
+                            <div class="col-md-12 text-center">
+                                <button class="btn bg-yellow-500 text-white hover:bg-yellow-700 btn-shadow btn-lg" type="submit" name="submit">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>  
+    </div>
+</section>
+<section id="cta" class="bg-fixed overlay" style="background-image: url(img/aina.jpg);">
+    <div class="container">
+        <div class="section-content" data-aos="fade-up">
+            <div class="row">
+                <div class="col-md-12 flex flex-col items-center  text-center">
+                    <img src="img/thanks.png" alt="Thanks">
+                    <p>Thank you so much for taking the time to visit my portfolio. I hope you enjoyed exploring my work and projects. Feel free to reach out if you have any questions or oppotunities for collaboration.</p>
+                    <a class="btn btn-outline-primary btn-lg mt-4">FEATURES</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</div>
+<footer class="mastfoot my-3">
+    <div class="inner container">
+         <div class="row">
+         	<div class="col-lg-4 col-md-12 d-flex align-items-center">
+         		
+         	</div>
+         	<div class="col-lg-4 col-md-12 d-flex align-items-center">
+         		<p class="mx-auto text-center mb-0">Portfolio Hart | © 2025 Reserved.</p>
+         	</div>
+           
+            <div class="col-lg-4 col-md-12">
+            	<nav class="nav nav-mastfoot justify-content-center">
+	                <a class="nav-link" href="https://wa.me/261346171642?text=Votre%20message%20ici">
+	                	<i class="fab fa-whatsapp"></i>
+	                </a>
+                    <a class="nav-link" href="https://web.facebook.com/ny.aina.7374?locale=fr_FR">
+	                	<i class="fab fa-facebook-f"></i>
+	                </a>
+	                <a class="nav-link" href="https://www.instagram.com/ainaharitiana">
+	                	<i class="fab fa-instagram"></i>
+	                </a>
+	                <a class="nav-link" href="https://www.linkedin.com/in/ny-aina-haritiana-ramandimbihanisoa">
+	                	<i class="fab fa-linkedin"></i>
+	                </a>
+	            </nav>
+            </div>
+            
+        </div>
+    </div>
+</footer>	
+    <!-- External JS -->
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1/jquery.js"></script>
+	<script src="vendor/bootstrap/popper.min.js"></script>
+	<script src="vendor/bootstrap/bootstrap.min.js"></script>
+	<script src="vendor/select2/select2.min.js "></script>
+	<script src="vendor/owlcarousel/owl.carousel.min.js"></script>
+	<script src="vendor/stellar/jquery.stellar.js" type="text/javascript" charset="utf-8"></script>
+	<script src="vendor/isotope/isotope.min.js"></script>
+	<script src="vendor/lightcase/lightcase.js"></script>
+	<script src="vendor/waypoints/waypoint.min.js"></script>
+	 <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+	 
+	<!-- Main JS -->
+	<script src="js/app.min.js "></script>
+	<script src="//localhost:35729/livereload.js"></script>
+</body>
+</html>
